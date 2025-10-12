@@ -1,1 +1,1 @@
-pudiyage website eka athal ekata hadala thiynneree
+pudiyage website eka athal ekata hadala thiynne
